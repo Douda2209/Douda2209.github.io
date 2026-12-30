@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dhia Eddine Moula – Computer Science Student, Hamburg</title>
+<meta name="description" content="Computer science student at TU Hamburg with experience in databases, SQL, Python and AI applications (RAG, LangChain).">
+<style>
+:root{--bg:#fafaf8;--card:#fff;--text:#1d232b;--muted:#5c6673;--accent:#1f3a5f;--line:#e3e6ea;--tag:#e8eef6;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#111418;--card:#181d23;--text:#e8ebef;--muted:#9aa5b1;--accent:#8db4e8;--line:#2a313a;--tag:#222c38}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:48px 20px 64px}
+h1{font-size:2.1rem;margin:0 0 4px;color:var(--accent)}
+h2{font-size:1.05rem;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);margin:40px 0 14px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.tagline{font-size:1.1rem;margin:0 0 14px}
+.links a{margin-right:16px;color:var(--accent);text-decoration:none;font-weight:600}
+.links a:hover{text-decoration:underline}
+.item{margin-bottom:20px}
+.row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.role{font-weight:650}
+.meta{color:var(--muted);font-size:.93rem}
+ul{margin:6px 0 0;padding-left:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:14px}
+.card p{margin:4px 0 8px}
+.tags span{display:inline-block;background:var(--tag);border-radius:5px;padding:1px 8px;margin:0 6px 6px 0;font-size:.82rem}
+.skills dt{font-weight:650;margin-top:8px}
+.skills dd{margin:0;color:var(--muted)}
+.chat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.chat .note{color:var(--muted);font-size:.85rem;margin:0 0 10px}
+#chat-log{max-height:320px;overflow-y:auto;margin-bottom:10px}
+.msg{margin:6px 0;padding:8px 12px;border-radius:8px;white-space:pre-wrap}
+.msg.user{background:var(--tag);margin-left:48px}
+.msg.bot{border:1px solid var(--line);margin-right:48px}
+.chips button{font:inherit;font-size:.85rem;background:var(--tag);color:var(--text);border:0;border-radius:14px;padding:4px 12px;margin:0 6px 6px 0;cursor:pointer}
+#chat-form{display:flex;gap:8px;margin-top:6px}
+#chat-input{flex:1;font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text)}
+#chat-form button{font:inherit;font-weight:600;padding:8px 16px;border:0;border-radius:8px;background:var(--accent);color:var(--bg);cursor:pointer}
+#chat-form button:disabled,#chat-input:disabled{opacity:.6;cursor:default}
+footer{margin-top:48px;color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>Dhia Eddine Moula</h1>
+  <p class="tagline">Computer science student in Hamburg, interested in AI applications, backend development and data.</p>
+  <p class="meta">Looking for a working student role in software development or AI.</p>
+  <p class="links">
+    <a href="mailto:dhia22092002@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/dhia-eddine-moula/" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/Douda2209" rel="noopener">GitHub</a>
+  </p>
+</header>
+
+<section>
+  <h2>About</h2>
+  <p>I study Computer Science (B.Sc.) at the Hamburg University of Technology, with graduation expected in 2027. I have worked as a working student on databases, report automation and data management, and I build my own projects in Python and Java, including a local RAG-based AI agent.</p>
+</section>
+
+<section id="chat-section" hidden>
+  <h2>Ask about me</h2>
+  <div class="chat">
+    <p class="note">An AI assistant answers questions about my background, based on my CV. It can make mistakes, so please check important details with me directly.</p>
+    <div id="chat-log" aria-live="polite"></div>
+    <div class="chips" id="chat-chips">
+      <button type="button">What projects has Dhia built?</button>
+      <button type="button">Which programming languages does Dhia know?</button>
+      <button type="button">What is Dhia's German level?</button>
+    </div>
+    <form id="chat-form">
+      <input id="chat-input" type="text" maxlength="500" placeholder="Ask a question about Dhia" aria-label="Your question" autocomplete="off">
+      <button type="submit">Send</button>
+    </form>
+  </div>
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <div class="item">
+    <div class="row"><span class="role">Working Student, Data Management – Nect GmbH</span><span class="meta">Dec 2025 – present</span></div>
+    <ul><li>Data collection and verification</li><li>Support with system optimization</li></ul>
+  </div>
+  <div class="item">
+    <div class="row"><span class="role">Working Student, Databases and MS Access Development – Deutsche Rentenversicherung Nord</span><span class="meta">Nov 2024 – Nov 2025</span></div>
+    <ul><li>Developed SQL queries and automated reports</li><li>Built an MS Access application for a digital migration using VBA and embedded SQL</li></ul>
+  </div>
+  <div class="item">
+    <div class="row"><span class="role">Front Office Agent – Niu Fusion, Novum Hospitality GmbH Hamburg</span><span class="meta">Dec 2023 – Nov 2024</span></div>
+    <ul><li>Customer service and daily work with hotel software systems</li><li>Training and onboarding of new employees</li></ul>
+  </div>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <div class="card">
+    <strong>Local AI agent for restaurant reviews</strong>
+    <p>An agent that analyzes restaurant reviews and answers questions about them.</p>
+    <div class="tags"><span>Python</span><span>RAG</span><span>LangChain</span><span>Ollama</span><span>Chroma</span></div>
+  </div>
+  <div class="card">
+    <strong>Adopt a Pet – backend for animal adoption</strong> <span class="meta">(in progress)</span>
+    <p>Designed the domain model and a workflow state machine for the adoption process.</p>
+    <div class="tags"><span>Java 21</span><span>Spring Boot</span><span>PostgreSQL</span><span>Flyway</span><span>Docker</span><span>GitHub Actions</span></div>
+  </div>
+  <div class="card">
+    <strong>Data mining project – Scientific Programming (TUHH)</strong>
+    <p>Analyzed large CSV datasets and visualized patterns over time with bar charts, heat maps and pie charts.</p>
+    <div class="tags"><span>Julia</span><span>Jupyter Notebook</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <dl class="skills">
+    <dt>Languages</dt><dd>Python, SQL, Java, C, C++, VBA, Julia</dd>
+    <dt>AI and ML</dt><dd>LangChain, RAG, Ollama, Chroma, scikit-learn, TensorFlow, NumPy</dd>
+    <dt>Backend and data</dt><dd>Spring Boot, REST APIs, PostgreSQL, Flyway</dd>
+    <dt>Tools</dt><dd>Git, GitHub Actions, Docker, Linux, Jupyter Notebook</dd>
+  </dl>
+</section>
+
+<section>
+  <h2>Education and certificates</h2>
+  <div class="item">
+    <div class="row"><span class="role">B.Sc. Computer Science – Hamburg University of Technology (TUHH)</span><span class="meta">Oct 2023 – expected 2027</span></div>
+    <p class="meta">Relevant courses: Databases, Machine Learning, Software Engineering, Distributed Systems, Computer Networks and Internet Security, Data Structures and Algorithms.</p>
+  </div>
+  <ul>
+    <li>Supervised Machine Learning (DeepLearning.AI), Jan 2026</li>
+    <li>Advanced Learning Algorithms (DeepLearning.AI), Apr 2026</li>
+    <li>Working with Large Language Models using Azure (Microsoft), Dec 2026</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Languages</h2>
+  <p>German, English, French: fluent (C1) · Arabic: native · Italian: A1</p>
+</section>
+
+<footer>© Dhia Eddine Moula</footer>
+<script>
+// Paste your deployed Worker URL here, e.g. "https://cv-chat.your-account.workers.dev".
+// While empty, the chat box stays hidden.
+const CHAT_URL = "";
+
+(function () {
+  if (!CHAT_URL) return;
+  const section = document.getElementById("chat-section");
+  const log = document.getElementById("chat-log");
+  const form = document.getElementById("chat-form");
+  const input = document.getElementById("chat-input");
+  const chips = document.getElementById("chat-chips");
+  const history = [];
+  let busy = false;
+  section.hidden = false;
+
+  function add(role, text) {
+    const div = document.createElement("div");
+    div.className = "msg " + role;
+    div.textContent = text;
+    log.appendChild(div);
+    log.scrollTop = log.scrollHeight;
+    return div;
+  }
+
+  async function ask(question) {
+    if (busy || !question.trim()) return;
+    busy = true;
+    input.disabled = true;
+    form.querySelector("button").disabled = true;
+    chips.hidden = true;
+    add("user", question);
+    history.push({ role: "user", content: question });
+    const pending = add("bot", "…");
+    try {
+      const res = await fetch(CHAT_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ messages: history.slice(-6) }),
+      });
+      const data = await res.json();
+      if (!res.ok || !data.reply) throw new Error(data.error || "Request failed");
+      pending.textContent = data.reply;
+      history.push({ role: "assistant", content: data.reply });
+    } catch (err) {
+      pending.textContent = "Sorry, the assistant is not available right now. Please contact me by email.";
+      history.pop();
+    } finally {
+      busy = false;
+      input.disabled = false;
+      form.querySelector("button").disabled = false;
+      input.focus();
+    }
+  }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    const q = input.value;
+    input.value = "";
+    ask(q);
+  });
+  chips.addEventListener("click", function (e) {
+    if (e.target.tagName === "BUTTON") ask(e.target.textContent);
+  });
+})();
+</script>
+</main>
+</body>
+</html>
