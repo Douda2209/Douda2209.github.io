@@ -185,7 +185,7 @@ const CHAT_URL = "";
       pending.textContent = data.reply;
       history.push({ role: "assistant", content: data.reply });
     } catch (err) {
-      pending.textContent = "Sorry, the assistant is not available right now. Please contact me by email.";
+      pending.textContent = "Sorry, the assistant is not available right now. Please contact me by email .";
       history.pop();
     } finally {
       busy = false;
